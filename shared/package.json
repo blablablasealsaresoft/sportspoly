@@ -1,0 +1,19 @@
+{
+  "name": "@predixt/shared",
+  "version": "1.0.0",
+  "description": "Shared types and utilities for PREDIXT",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc --watch",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "zod": "^3.22.4"
+  },
+  "devDependencies": {
+    "typescript": "^5.3.3"
+  }
+}
+
